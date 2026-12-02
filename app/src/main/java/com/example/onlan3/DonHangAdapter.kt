@@ -30,7 +30,7 @@ class DonHangAdapter (
         val tienGoc = Don.soLuong_2313*10000
 
         holder.binding.txtMaQuay.text = Don.maQuay_2313
-        holder.binding.txtTenKhach.text = Don.tenKhach_2313
+        holder.binding.txtTenKhach.text = Don.tenVietTat_2313
         holder.binding.txtSoLuong.text = "${Don.soLuong_2313}"
         holder.binding.txtSoTien.text = "${tienGoc}"
 
