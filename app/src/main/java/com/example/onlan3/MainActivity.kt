@@ -1,10 +1,12 @@
 package com.example.onlan3
 
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.onlan3.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
@@ -55,6 +57,17 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        adapter = DonHangAdapter(danhSachDon){
+            maDon ->
+            Toast.makeText(this, "Don dang chon la ${maDon}", Toast.LENGTH_SHORT).show()
+        }
+
+        binding.rvChon.layoutManager = LinearLayoutManager(this)
+        binding.rvChon.adapter = adapter
+
+        binding.btnThem.setOnClickListener{
+            them_2313()
+        }
 
 
     }
